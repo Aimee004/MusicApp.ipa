@@ -1,0 +1,22 @@
+name: MusicApp
+packages:
+  YouTubeKit:
+    url: https://github.com/alexeichhorn/YouTubeKit
+    branch: main
+targets:
+  MusicApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [MusicApp.swift]
+    dependencies:
+      - package: YouTubeKit
+    info:
+      path: Info.plist
+      properties:
+        UIBackgroundModes: [audio]
+        UILaunchScreen: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.canhan.musicapp
+        SWIFT_VERSION: "5.0"
